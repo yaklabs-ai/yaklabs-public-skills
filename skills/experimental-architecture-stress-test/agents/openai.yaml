@@ -1,0 +1,4 @@
+interface:
+  display_name: "Experimental Architecture Stress-Test"
+  short_description: "Stress-test a feature's architecture before coding"
+  default_prompt: "Use $experimental-architecture-stress-test to validate a feature's architecture before implementation: draft it concretely, stress it across green/yellow/red flows, review it from the reviewer perspectives, and render a keep/revise/redesign verdict that clusters findings by root cause."

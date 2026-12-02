@@ -1,0 +1,3770 @@
+[
+ {
+  "id": "ba_0004",
+  "date": "2026-06-01",
+  "amount": -34331,
+  "vendor": "Gusto",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Payroll and payroll taxes"
+ },
+ {
+  "id": "ca_0020",
+  "date": "2026-06-02",
+  "amount": -768.43,
+  "vendor": "Datadog",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ba_0006",
+  "date": "2026-06-03",
+  "amount": -6500,
+  "vendor": "Main Street Cowork",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Office membership"
+ },
+ {
+  "id": "ca_0013",
+  "date": "2026-06-03",
+  "amount": -205.76,
+  "vendor": "Figma",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0014",
+  "date": "2026-06-03",
+  "amount": -172.04,
+  "vendor": "Notion",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0027",
+  "date": "2026-06-03",
+  "amount": -105.73,
+  "vendor": "Sweetgreen",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0037",
+  "date": "2026-06-03",
+  "amount": 499,
+  "vendor": "Orbit Analytics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0038",
+  "date": "2026-06-03",
+  "amount": -14.77,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0021",
+  "date": "2026-06-05",
+  "amount": -427.51,
+  "vendor": "United Airlines",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0024",
+  "date": "2026-06-06",
+  "amount": -77.13,
+  "vendor": "Uber",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0028",
+  "date": "2026-06-07",
+  "amount": -17.68,
+  "vendor": "Local Coffee Roasters",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ba_0007",
+  "date": "2026-06-08",
+  "amount": -5600,
+  "vendor": "Example Law LLP",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Corporate and contracts"
+ },
+ {
+  "id": "ca_0017",
+  "date": "2026-06-08",
+  "amount": -1817.82,
+  "vendor": "Anthropic",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0032",
+  "date": "2026-06-08",
+  "amount": -580.79,
+  "vendor": "Team dinner: Trattoria Uno",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0033",
+  "date": "2026-06-08",
+  "amount": 199,
+  "vendor": "Orbit Analytics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0034",
+  "date": "2026-06-08",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0001",
+  "date": "2026-06-10",
+  "amount": 2500000,
+  "vendor": "Seed round SAFE",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Seed SAFE, several angels"
+ },
+ {
+  "id": "ba_0008",
+  "date": "2026-06-10",
+  "amount": -1500,
+  "vendor": "Ledger & Co Accounting",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Bookkeeping"
+ },
+ {
+  "id": "ca_0023",
+  "date": "2026-06-10",
+  "amount": -326.56,
+  "vendor": "Marriott",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0030",
+  "date": "2026-06-11",
+  "amount": -34.24,
+  "vendor": "Local Coffee Roasters",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0035",
+  "date": "2026-06-11",
+  "amount": 499,
+  "vendor": "Fernhill Media",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0036",
+  "date": "2026-06-11",
+  "amount": -14.77,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0039",
+  "date": "2026-06-11",
+  "amount": 999,
+  "vendor": "Maple & Co",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0040",
+  "date": "2026-06-11",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0002",
+  "date": "2026-06-12",
+  "amount": -2000000,
+  "vendor": "Transfer to Treasury",
+  "source": "Bank",
+  "account": "Checking"
+ },
+ {
+  "id": "ba_0003",
+  "date": "2026-06-12",
+  "amount": 2000000,
+  "vendor": "Transfer from Checking",
+  "source": "Bank",
+  "account": "Treasury"
+ },
+ {
+  "id": "ca_0026",
+  "date": "2026-06-12",
+  "amount": -64.72,
+  "vendor": "Uber",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0043",
+  "date": "2026-06-12",
+  "amount": 499,
+  "vendor": "Harbor Robotics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0044",
+  "date": "2026-06-12",
+  "amount": -14.77,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0005",
+  "date": "2026-06-15",
+  "amount": -34154,
+  "vendor": "Gusto",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Payroll and payroll taxes"
+ },
+ {
+  "id": "ca_0031",
+  "date": "2026-06-15",
+  "amount": -692.78,
+  "vendor": "Team dinner: Trattoria Uno",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0045",
+  "date": "2026-06-15",
+  "amount": 999,
+  "vendor": "Orbit Analytics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0046",
+  "date": "2026-06-15",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0047",
+  "date": "2026-06-16",
+  "amount": 297,
+  "vendor": "Orbit Analytics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0048",
+  "date": "2026-06-16",
+  "amount": -8.91,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0012",
+  "date": "2026-06-17",
+  "amount": -312.76,
+  "vendor": "Slack",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0010",
+  "date": "2026-06-18",
+  "amount": -1973.85,
+  "vendor": "AWS",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0015",
+  "date": "2026-06-18",
+  "amount": -323.32,
+  "vendor": "Google Workspace",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0022",
+  "date": "2026-06-18",
+  "amount": -522.44,
+  "vendor": "Marriott",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0029",
+  "date": "2026-06-18",
+  "amount": -37.34,
+  "vendor": "Local Coffee Roasters",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0011",
+  "date": "2026-06-19",
+  "amount": -418.83,
+  "vendor": "GitHub",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0018",
+  "date": "2026-06-19",
+  "amount": -433.78,
+  "vendor": "Vercel",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0019",
+  "date": "2026-06-19",
+  "amount": -155.82,
+  "vendor": "Linear",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0025",
+  "date": "2026-06-19",
+  "amount": -27.21,
+  "vendor": "Uber",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0041",
+  "date": "2026-06-22",
+  "amount": 999,
+  "vendor": "Orbit Analytics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0042",
+  "date": "2026-06-22",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0016",
+  "date": "2026-06-27",
+  "amount": -1364.13,
+  "vendor": "OpenAI",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ba_0009",
+  "date": "2026-06-28",
+  "amount": 7060.37,
+  "vendor": "Treasury interest",
+  "source": "Bank",
+  "account": "Treasury"
+ },
+ {
+  "id": "ba_0051",
+  "date": "2026-07-01",
+  "amount": -38262,
+  "vendor": "Gusto",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Payroll and payroll taxes"
+ },
+ {
+  "id": "ca_0076",
+  "date": "2026-07-01",
+  "amount": -531.37,
+  "vendor": "Team dinner: Trattoria Uno",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ba_0057",
+  "date": "2026-07-02",
+  "amount": -150000,
+  "vendor": "Transfer to Checking",
+  "source": "Bank",
+  "account": "Treasury"
+ },
+ {
+  "id": "ba_0058",
+  "date": "2026-07-02",
+  "amount": 150000,
+  "vendor": "Transfer from Treasury",
+  "source": "Bank",
+  "account": "Checking"
+ },
+ {
+  "id": "ca_0064",
+  "date": "2026-07-02",
+  "amount": -325.16,
+  "vendor": "Google Workspace",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0086",
+  "date": "2026-07-02",
+  "amount": 999,
+  "vendor": "Bright Path Health",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0087",
+  "date": "2026-07-02",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0090",
+  "date": "2026-07-02",
+  "amount": 99,
+  "vendor": "Orbit Analytics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0091",
+  "date": "2026-07-02",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0053",
+  "date": "2026-07-03",
+  "amount": -6500,
+  "vendor": "Main Street Cowork",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Office membership"
+ },
+ {
+  "id": "st_0049",
+  "date": "2026-07-03",
+  "amount": -4792.9,
+  "vendor": "Payout to Checking",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0094",
+  "date": "2026-07-03",
+  "amount": 499,
+  "vendor": "Bright Path Health",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0095",
+  "date": "2026-07-03",
+  "amount": -14.77,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0050",
+  "date": "2026-07-04",
+  "amount": 4792.9,
+  "vendor": "STRIPE TRANSFER",
+  "source": "Bank",
+  "account": "Checking"
+ },
+ {
+  "id": "st_0098",
+  "date": "2026-07-04",
+  "amount": 499,
+  "vendor": "Fernhill Media",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0099",
+  "date": "2026-07-04",
+  "amount": -14.77,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0440",
+  "date": "2026-07-05",
+  "amount": -10860.67,
+  "vendor": "CARD PAYMENT - THANK YOU",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Company card statement 2026-06"
+ },
+ {
+  "id": "ca_0441",
+  "date": "2026-07-05",
+  "amount": 10860.67,
+  "vendor": "Payment received",
+  "source": "Card",
+  "account": "Company card",
+  "note": "Statement payment"
+ },
+ {
+  "id": "ca_0073",
+  "date": "2026-07-06",
+  "amount": -30.56,
+  "vendor": "Uber",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0066",
+  "date": "2026-07-08",
+  "amount": -1115.44,
+  "vendor": "Anthropic",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0074",
+  "date": "2026-07-08",
+  "amount": -67.83,
+  "vendor": "Sweetgreen",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0069",
+  "date": "2026-07-09",
+  "amount": -671.02,
+  "vendor": "Datadog",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0096",
+  "date": "2026-07-09",
+  "amount": 999,
+  "vendor": "Lumen Ops",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0097",
+  "date": "2026-07-09",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0054",
+  "date": "2026-07-10",
+  "amount": -1500,
+  "vendor": "Ledger & Co Accounting",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Bookkeeping"
+ },
+ {
+  "id": "ca_0060",
+  "date": "2026-07-10",
+  "amount": -609.54,
+  "vendor": "GitHub",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0065",
+  "date": "2026-07-10",
+  "amount": -1072.2,
+  "vendor": "OpenAI",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0100",
+  "date": "2026-07-10",
+  "amount": 999,
+  "vendor": "Orbit Analytics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0101",
+  "date": "2026-07-10",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0102",
+  "date": "2026-07-11",
+  "amount": 199,
+  "vendor": "Copperline",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0103",
+  "date": "2026-07-11",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0071",
+  "date": "2026-07-12",
+  "amount": -709.16,
+  "vendor": "Marriott",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0078",
+  "date": "2026-07-12",
+  "amount": 199,
+  "vendor": "Harbor Robotics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0079",
+  "date": "2026-07-12",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0072",
+  "date": "2026-07-13",
+  "amount": -693.77,
+  "vendor": "Marriott",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0084",
+  "date": "2026-07-13",
+  "amount": 999,
+  "vendor": "Orbit Analytics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0085",
+  "date": "2026-07-13",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0052",
+  "date": "2026-07-15",
+  "amount": -38948,
+  "vendor": "Gusto",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Payroll and payroll taxes"
+ },
+ {
+  "id": "ca_0062",
+  "date": "2026-07-15",
+  "amount": -239.37,
+  "vendor": "Figma",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0068",
+  "date": "2026-07-15",
+  "amount": -93.36,
+  "vendor": "Linear",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0088",
+  "date": "2026-07-15",
+  "amount": 297,
+  "vendor": "Maple & Co",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0089",
+  "date": "2026-07-15",
+  "amount": -8.91,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0067",
+  "date": "2026-07-16",
+  "amount": -355.38,
+  "vendor": "Vercel",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0070",
+  "date": "2026-07-18",
+  "amount": -1215.67,
+  "vendor": "United Airlines",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0092",
+  "date": "2026-07-18",
+  "amount": 99,
+  "vendor": "Orbit Analytics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0093",
+  "date": "2026-07-18",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0055",
+  "date": "2026-07-19",
+  "amount": -9000,
+  "vendor": "Contract designer",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Brand and website"
+ },
+ {
+  "id": "ca_0075",
+  "date": "2026-07-19",
+  "amount": -36.82,
+  "vendor": "Local Coffee Roasters",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0063",
+  "date": "2026-07-20",
+  "amount": -175.67,
+  "vendor": "Notion",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0077",
+  "date": "2026-07-21",
+  "amount": -3899.0,
+  "vendor": "Apple",
+  "source": "Card",
+  "account": "Company card",
+  "note": "Laptop for new hire"
+ },
+ {
+  "id": "ca_0059",
+  "date": "2026-07-22",
+  "amount": -3621.36,
+  "vendor": "AWS",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0061",
+  "date": "2026-07-22",
+  "amount": -494.27,
+  "vendor": "Slack",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0080",
+  "date": "2026-07-23",
+  "amount": 1497,
+  "vendor": "Quartz Logistics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0081",
+  "date": "2026-07-23",
+  "amount": -43.71,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0082",
+  "date": "2026-07-25",
+  "amount": 99,
+  "vendor": "Quartz Logistics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0083",
+  "date": "2026-07-25",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0056",
+  "date": "2026-07-28",
+  "amount": 6630.6,
+  "vendor": "Treasury interest",
+  "source": "Bank",
+  "account": "Treasury"
+ },
+ {
+  "id": "ba_0106",
+  "date": "2026-08-01",
+  "amount": -42890,
+  "vendor": "Gusto",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Payroll and payroll taxes"
+ },
+ {
+  "id": "ca_0116",
+  "date": "2026-08-01",
+  "amount": -486.62,
+  "vendor": "Slack",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0128",
+  "date": "2026-08-01",
+  "amount": -71.17,
+  "vendor": "Uber",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0147",
+  "date": "2026-08-01",
+  "amount": 597,
+  "vendor": "Maple & Co",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0148",
+  "date": "2026-08-01",
+  "amount": -17.61,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0167",
+  "date": "2026-08-01",
+  "amount": 199,
+  "vendor": "Fernhill Media",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0168",
+  "date": "2026-08-01",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0112",
+  "date": "2026-08-02",
+  "amount": -150000,
+  "vendor": "Transfer to Checking",
+  "source": "Bank",
+  "account": "Treasury"
+ },
+ {
+  "id": "ba_0113",
+  "date": "2026-08-02",
+  "amount": 150000,
+  "vendor": "Transfer from Treasury",
+  "source": "Bank",
+  "account": "Checking"
+ },
+ {
+  "id": "st_0161",
+  "date": "2026-08-02",
+  "amount": 999,
+  "vendor": "Lumen Ops",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0162",
+  "date": "2026-08-02",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0108",
+  "date": "2026-08-03",
+  "amount": -6500,
+  "vendor": "Main Street Cowork",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Office membership"
+ },
+ {
+  "id": "ca_0118",
+  "date": "2026-08-03",
+  "amount": -275.41,
+  "vendor": "Notion",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0104",
+  "date": "2026-08-03",
+  "amount": -7262.11,
+  "vendor": "Payout to Checking",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0145",
+  "date": "2026-08-03",
+  "amount": 999,
+  "vendor": "Maple & Co",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0146",
+  "date": "2026-08-03",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0105",
+  "date": "2026-08-04",
+  "amount": 7262.11,
+  "vendor": "STRIPE TRANSFER",
+  "source": "Bank",
+  "account": "Checking"
+ },
+ {
+  "id": "ca_0133",
+  "date": "2026-08-04",
+  "amount": -18.62,
+  "vendor": "Local Coffee Roasters",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0139",
+  "date": "2026-08-04",
+  "amount": 99,
+  "vendor": "Tidewater Labs",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0140",
+  "date": "2026-08-04",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0442",
+  "date": "2026-08-05",
+  "amount": -15956.95,
+  "vendor": "CARD PAYMENT - THANK YOU",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Company card statement 2026-07"
+ },
+ {
+  "id": "ca_0443",
+  "date": "2026-08-05",
+  "amount": 15956.95,
+  "vendor": "Payment received",
+  "source": "Card",
+  "account": "Company card",
+  "note": "Statement payment"
+ },
+ {
+  "id": "st_0149",
+  "date": "2026-08-05",
+  "amount": 999,
+  "vendor": "Harbor Robotics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0150",
+  "date": "2026-08-05",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0120",
+  "date": "2026-08-06",
+  "amount": -1778.41,
+  "vendor": "OpenAI",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0141",
+  "date": "2026-08-06",
+  "amount": 199,
+  "vendor": "Tidewater Labs",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0142",
+  "date": "2026-08-06",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0134",
+  "date": "2026-08-07",
+  "amount": -25.21,
+  "vendor": "Local Coffee Roasters",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0155",
+  "date": "2026-08-07",
+  "amount": 199,
+  "vendor": "Bright Path Health",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0156",
+  "date": "2026-08-07",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0109",
+  "date": "2026-08-08",
+  "amount": -4200,
+  "vendor": "Example Law LLP",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Corporate and contracts"
+ },
+ {
+  "id": "ca_0121",
+  "date": "2026-08-08",
+  "amount": -1670.69,
+  "vendor": "Anthropic",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0126",
+  "date": "2026-08-08",
+  "amount": -730.92,
+  "vendor": "Marriott",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0119",
+  "date": "2026-08-09",
+  "amount": -470.17,
+  "vendor": "Google Workspace",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ba_0110",
+  "date": "2026-08-10",
+  "amount": -1500,
+  "vendor": "Ledger & Co Accounting",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Bookkeeping"
+ },
+ {
+  "id": "ca_0117",
+  "date": "2026-08-10",
+  "amount": -314.33,
+  "vendor": "Figma",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0157",
+  "date": "2026-08-10",
+  "amount": 99,
+  "vendor": "Quartz Logistics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0158",
+  "date": "2026-08-10",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0159",
+  "date": "2026-08-11",
+  "amount": 199,
+  "vendor": "Copperline",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0160",
+  "date": "2026-08-11",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0132",
+  "date": "2026-08-12",
+  "amount": -59.46,
+  "vendor": "Local Coffee Roasters",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0151",
+  "date": "2026-08-12",
+  "amount": 999,
+  "vendor": "Maple & Co",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0152",
+  "date": "2026-08-12",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0107",
+  "date": "2026-08-15",
+  "amount": -43108,
+  "vendor": "Gusto",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Payroll and payroll taxes"
+ },
+ {
+  "id": "ca_0131",
+  "date": "2026-08-15",
+  "amount": -154.78,
+  "vendor": "Sweetgreen",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0127",
+  "date": "2026-08-16",
+  "amount": -379.95,
+  "vendor": "Marriott",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0129",
+  "date": "2026-08-16",
+  "amount": -75.31,
+  "vendor": "Uber",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0114",
+  "date": "2026-08-17",
+  "amount": -2659.32,
+  "vendor": "AWS",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0165",
+  "date": "2026-08-17",
+  "amount": 999,
+  "vendor": "Maple & Co",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0166",
+  "date": "2026-08-17",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0130",
+  "date": "2026-08-20",
+  "amount": -63.24,
+  "vendor": "Sweetgreen",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0135",
+  "date": "2026-08-20",
+  "amount": -502.19,
+  "vendor": "Team dinner: Trattoria Uno",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0136",
+  "date": "2026-08-20",
+  "amount": -892.62,
+  "vendor": "Team dinner: Trattoria Uno",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0171",
+  "date": "2026-08-20",
+  "amount": 199,
+  "vendor": "Orbit Analytics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0172",
+  "date": "2026-08-20",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0123",
+  "date": "2026-08-21",
+  "amount": -139.45,
+  "vendor": "Linear",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0137",
+  "date": "2026-08-21",
+  "amount": 99,
+  "vendor": "Lumen Ops",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0138",
+  "date": "2026-08-21",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0115",
+  "date": "2026-08-23",
+  "amount": -547.93,
+  "vendor": "GitHub",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0143",
+  "date": "2026-08-24",
+  "amount": 499,
+  "vendor": "Tidewater Labs",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0144",
+  "date": "2026-08-24",
+  "amount": -14.77,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0122",
+  "date": "2026-08-25",
+  "amount": -452.01,
+  "vendor": "Vercel",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0169",
+  "date": "2026-08-25",
+  "amount": 199,
+  "vendor": "Maple & Co",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0170",
+  "date": "2026-08-25",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0124",
+  "date": "2026-08-26",
+  "amount": -554.98,
+  "vendor": "Datadog",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0153",
+  "date": "2026-08-26",
+  "amount": 199,
+  "vendor": "Orbit Analytics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0154",
+  "date": "2026-08-26",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0125",
+  "date": "2026-08-27",
+  "amount": -1202.2,
+  "vendor": "United Airlines",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0163",
+  "date": "2026-08-27",
+  "amount": 999,
+  "vendor": "Quartz Logistics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0164",
+  "date": "2026-08-27",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0111",
+  "date": "2026-08-28",
+  "amount": 6106.53,
+  "vendor": "Treasury interest",
+  "source": "Bank",
+  "account": "Treasury"
+ },
+ {
+  "id": "ba_0175",
+  "date": "2026-09-01",
+  "amount": -47169,
+  "vendor": "Gusto",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Payroll and payroll taxes"
+ },
+ {
+  "id": "st_0214",
+  "date": "2026-09-01",
+  "amount": 99,
+  "vendor": "Lumen Ops",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0215",
+  "date": "2026-09-01",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0216",
+  "date": "2026-09-01",
+  "amount": 999,
+  "vendor": "Tidewater Labs",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0217",
+  "date": "2026-09-01",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0232",
+  "date": "2026-09-01",
+  "amount": 99,
+  "vendor": "Orbit Analytics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0233",
+  "date": "2026-09-01",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0248",
+  "date": "2026-09-01",
+  "amount": 499,
+  "vendor": "Copperline",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0249",
+  "date": "2026-09-01",
+  "amount": -14.77,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0180",
+  "date": "2026-09-02",
+  "amount": -150000,
+  "vendor": "Transfer to Checking",
+  "source": "Bank",
+  "account": "Treasury"
+ },
+ {
+  "id": "ba_0181",
+  "date": "2026-09-02",
+  "amount": 150000,
+  "vendor": "Transfer from Treasury",
+  "source": "Bank",
+  "account": "Checking"
+ },
+ {
+  "id": "ba_0177",
+  "date": "2026-09-03",
+  "amount": -9000,
+  "vendor": "Main Street Cowork",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Office membership"
+ },
+ {
+  "id": "ca_0189",
+  "date": "2026-09-03",
+  "amount": -2987.43,
+  "vendor": "Anthropic",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0200",
+  "date": "2026-09-03",
+  "amount": -68.88,
+  "vendor": "Sweetgreen",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0173",
+  "date": "2026-09-03",
+  "amount": -8520.0,
+  "vendor": "Payout to Checking",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0228",
+  "date": "2026-09-03",
+  "amount": 999,
+  "vendor": "Copperline",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0229",
+  "date": "2026-09-03",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0174",
+  "date": "2026-09-04",
+  "amount": 8520.0,
+  "vendor": "STRIPE TRANSFER",
+  "source": "Bank",
+  "account": "Checking"
+ },
+ {
+  "id": "st_0206",
+  "date": "2026-09-04",
+  "amount": 199,
+  "vendor": "Tidewater Labs",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0207",
+  "date": "2026-09-04",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0444",
+  "date": "2026-09-05",
+  "amount": -13524.99,
+  "vendor": "CARD PAYMENT - THANK YOU",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Company card statement 2026-08"
+ },
+ {
+  "id": "ca_0197",
+  "date": "2026-09-05",
+  "amount": -78.8,
+  "vendor": "Uber",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0202",
+  "date": "2026-09-05",
+  "amount": -848.51,
+  "vendor": "Team dinner: Trattoria Uno",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0445",
+  "date": "2026-09-05",
+  "amount": 13524.99,
+  "vendor": "Payment received",
+  "source": "Card",
+  "account": "Company card",
+  "note": "Statement payment"
+ },
+ {
+  "id": "st_0204",
+  "date": "2026-09-05",
+  "amount": 499,
+  "vendor": "Fernhill Media",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0205",
+  "date": "2026-09-05",
+  "amount": -14.77,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0224",
+  "date": "2026-09-05",
+  "amount": 199,
+  "vendor": "Tidewater Labs",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0225",
+  "date": "2026-09-05",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0230",
+  "date": "2026-09-06",
+  "amount": 99,
+  "vendor": "Tidewater Labs",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0231",
+  "date": "2026-09-06",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0185",
+  "date": "2026-09-07",
+  "amount": -231.66,
+  "vendor": "Figma",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0196",
+  "date": "2026-09-07",
+  "amount": -82.49,
+  "vendor": "Uber",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0234",
+  "date": "2026-09-08",
+  "amount": 499,
+  "vendor": "Orbit Analytics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0235",
+  "date": "2026-09-08",
+  "amount": -14.77,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0195",
+  "date": "2026-09-09",
+  "amount": -704.49,
+  "vendor": "Marriott",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0222",
+  "date": "2026-09-09",
+  "amount": 99,
+  "vendor": "Hillside Studio",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0223",
+  "date": "2026-09-09",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0242",
+  "date": "2026-09-09",
+  "amount": 297,
+  "vendor": "Hillside Studio",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0243",
+  "date": "2026-09-09",
+  "amount": -8.91,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0178",
+  "date": "2026-09-10",
+  "amount": -1500,
+  "vendor": "Ledger & Co Accounting",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Bookkeeping"
+ },
+ {
+  "id": "st_0218",
+  "date": "2026-09-10",
+  "amount": 499,
+  "vendor": "Quartz Logistics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0219",
+  "date": "2026-09-10",
+  "amount": -14.77,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0244",
+  "date": "2026-09-10",
+  "amount": 199,
+  "vendor": "Copperline",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0245",
+  "date": "2026-09-10",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0212",
+  "date": "2026-09-12",
+  "amount": 499,
+  "vendor": "Lumen Ops",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0213",
+  "date": "2026-09-12",
+  "amount": -14.77,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0198",
+  "date": "2026-09-13",
+  "amount": -49.16,
+  "vendor": "Uber",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0238",
+  "date": "2026-09-14",
+  "amount": 1497,
+  "vendor": "Copperline",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0239",
+  "date": "2026-09-14",
+  "amount": -43.71,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0176",
+  "date": "2026-09-15",
+  "amount": -46663,
+  "vendor": "Gusto",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Payroll and payroll taxes"
+ },
+ {
+  "id": "ca_0187",
+  "date": "2026-09-15",
+  "amount": -369.02,
+  "vendor": "Google Workspace",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0236",
+  "date": "2026-09-15",
+  "amount": 1497,
+  "vendor": "Hillside Studio",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0237",
+  "date": "2026-09-15",
+  "amount": -43.71,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0194",
+  "date": "2026-09-17",
+  "amount": -1203.51,
+  "vendor": "United Airlines",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0210",
+  "date": "2026-09-17",
+  "amount": 199,
+  "vendor": "Tidewater Labs",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0211",
+  "date": "2026-09-17",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0246",
+  "date": "2026-09-17",
+  "amount": 199,
+  "vendor": "Maple & Co",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0247",
+  "date": "2026-09-17",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0182",
+  "date": "2026-09-18",
+  "amount": -3774.61,
+  "vendor": "AWS",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0184",
+  "date": "2026-09-18",
+  "amount": -400.95,
+  "vendor": "Slack",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0193",
+  "date": "2026-09-18",
+  "amount": -841.39,
+  "vendor": "United Airlines",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0226",
+  "date": "2026-09-18",
+  "amount": 499,
+  "vendor": "Quartz Logistics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0227",
+  "date": "2026-09-18",
+  "amount": -14.77,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0190",
+  "date": "2026-09-20",
+  "amount": -433.33,
+  "vendor": "Vercel",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0191",
+  "date": "2026-09-20",
+  "amount": -195.76,
+  "vendor": "Linear",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0199",
+  "date": "2026-09-22",
+  "amount": -77.92,
+  "vendor": "Sweetgreen",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0208",
+  "date": "2026-09-22",
+  "amount": 999,
+  "vendor": "Bright Path Health",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0209",
+  "date": "2026-09-22",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0192",
+  "date": "2026-09-23",
+  "amount": -880.06,
+  "vendor": "Datadog",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0240",
+  "date": "2026-09-23",
+  "amount": 199,
+  "vendor": "Bright Path Health",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0241",
+  "date": "2026-09-23",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0203",
+  "date": "2026-09-24",
+  "amount": -1240.0,
+  "vendor": "Summit Event Rentals",
+  "source": "Card",
+  "account": "Company card",
+  "note": "Booth for a meetup"
+ },
+ {
+  "id": "ca_0183",
+  "date": "2026-09-25",
+  "amount": -615.66,
+  "vendor": "GitHub",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0186",
+  "date": "2026-09-25",
+  "amount": -190.01,
+  "vendor": "Notion",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0188",
+  "date": "2026-09-25",
+  "amount": -1997.78,
+  "vendor": "OpenAI",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0201",
+  "date": "2026-09-26",
+  "amount": -45.13,
+  "vendor": "Local Coffee Roasters",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0220",
+  "date": "2026-09-26",
+  "amount": 99,
+  "vendor": "Bright Path Health",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0221",
+  "date": "2026-09-26",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0179",
+  "date": "2026-09-28",
+  "amount": 5580.39,
+  "vendor": "Treasury interest",
+  "source": "Bank",
+  "account": "Treasury"
+ },
+ {
+  "id": "ba_0252",
+  "date": "2026-10-01",
+  "amount": -50837,
+  "vendor": "Gusto",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Payroll and payroll taxes"
+ },
+ {
+  "id": "st_0317",
+  "date": "2026-10-01",
+  "amount": 199,
+  "vendor": "Fernhill Media",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0318",
+  "date": "2026-10-01",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0259",
+  "date": "2026-10-02",
+  "amount": -150000,
+  "vendor": "Transfer to Checking",
+  "source": "Bank",
+  "account": "Treasury"
+ },
+ {
+  "id": "ba_0260",
+  "date": "2026-10-02",
+  "amount": 150000,
+  "vendor": "Transfer from Treasury",
+  "source": "Bank",
+  "account": "Checking"
+ },
+ {
+  "id": "ca_0275",
+  "date": "2026-10-02",
+  "amount": -529.98,
+  "vendor": "Marriott",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0279",
+  "date": "2026-10-02",
+  "amount": -123.12,
+  "vendor": "Sweetgreen",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0283",
+  "date": "2026-10-02",
+  "amount": -561.77,
+  "vendor": "Team dinner: Trattoria Uno",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ba_0254",
+  "date": "2026-10-03",
+  "amount": -9000,
+  "vendor": "Main Street Cowork",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Office membership"
+ },
+ {
+  "id": "ca_0273",
+  "date": "2026-10-03",
+  "amount": -512.41,
+  "vendor": "United Airlines",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0250",
+  "date": "2026-10-03",
+  "amount": -10645.97,
+  "vendor": "Payout to Checking",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0291",
+  "date": "2026-10-03",
+  "amount": 99,
+  "vendor": "Maple & Co",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0292",
+  "date": "2026-10-03",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0321",
+  "date": "2026-10-03",
+  "amount": 99,
+  "vendor": "Fernhill Media",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0322",
+  "date": "2026-10-03",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0327",
+  "date": "2026-10-03",
+  "amount": 999,
+  "vendor": "Fernhill Media",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0328",
+  "date": "2026-10-03",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0251",
+  "date": "2026-10-04",
+  "amount": 10645.97,
+  "vendor": "STRIPE TRANSFER",
+  "source": "Bank",
+  "account": "Checking"
+ },
+ {
+  "id": "ca_0263",
+  "date": "2026-10-04",
+  "amount": -667.42,
+  "vendor": "Slack",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ba_0446",
+  "date": "2026-10-05",
+  "amount": -17316.55,
+  "vendor": "CARD PAYMENT - THANK YOU",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Company card statement 2026-09"
+ },
+ {
+  "id": "ca_0447",
+  "date": "2026-10-05",
+  "amount": 17316.55,
+  "vendor": "Payment received",
+  "source": "Card",
+  "account": "Company card",
+  "note": "Statement payment"
+ },
+ {
+  "id": "st_0311",
+  "date": "2026-10-05",
+  "amount": 99,
+  "vendor": "Lumen Ops",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0312",
+  "date": "2026-10-05",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0333",
+  "date": "2026-10-05",
+  "amount": 499,
+  "vendor": "Hillside Studio",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0334",
+  "date": "2026-10-05",
+  "amount": -14.77,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0285",
+  "date": "2026-10-06",
+  "amount": 499,
+  "vendor": "Hillside Studio",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0286",
+  "date": "2026-10-06",
+  "amount": -14.77,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0261",
+  "date": "2026-10-07",
+  "amount": -4121.72,
+  "vendor": "AWS",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ba_0255",
+  "date": "2026-10-08",
+  "amount": -4200,
+  "vendor": "Example Law LLP",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Corporate and contracts"
+ },
+ {
+  "id": "ca_0262",
+  "date": "2026-10-08",
+  "amount": -663.76,
+  "vendor": "GitHub",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0268",
+  "date": "2026-10-08",
+  "amount": -2690.07,
+  "vendor": "Anthropic",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0295",
+  "date": "2026-10-08",
+  "amount": 499,
+  "vendor": "Orbit Analytics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0296",
+  "date": "2026-10-08",
+  "amount": -14.77,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0274",
+  "date": "2026-10-09",
+  "amount": -731.58,
+  "vendor": "Marriott",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0280",
+  "date": "2026-10-09",
+  "amount": -23.34,
+  "vendor": "Local Coffee Roasters",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0281",
+  "date": "2026-10-09",
+  "amount": -35.06,
+  "vendor": "Local Coffee Roasters",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0323",
+  "date": "2026-10-09",
+  "amount": 499,
+  "vendor": "Bright Path Health",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0324",
+  "date": "2026-10-09",
+  "amount": -14.77,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0335",
+  "date": "2026-10-09",
+  "amount": 999,
+  "vendor": "Orbit Analytics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0336",
+  "date": "2026-10-09",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0256",
+  "date": "2026-10-10",
+  "amount": -1500,
+  "vendor": "Ledger & Co Accounting",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Bookkeeping"
+ },
+ {
+  "id": "ca_0267",
+  "date": "2026-10-10",
+  "amount": -3097.46,
+  "vendor": "OpenAI",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0337",
+  "date": "2026-10-10",
+  "amount": 199,
+  "vendor": "Quartz Logistics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0338",
+  "date": "2026-10-10",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0331",
+  "date": "2026-10-11",
+  "amount": 99,
+  "vendor": "Copperline",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0332",
+  "date": "2026-10-11",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0266",
+  "date": "2026-10-13",
+  "amount": -499.31,
+  "vendor": "Google Workspace",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0271",
+  "date": "2026-10-13",
+  "amount": -1067.59,
+  "vendor": "Datadog",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0293",
+  "date": "2026-10-13",
+  "amount": 999,
+  "vendor": "Hillside Studio",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0294",
+  "date": "2026-10-13",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0253",
+  "date": "2026-10-15",
+  "amount": -50815,
+  "vendor": "Gusto",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Payroll and payroll taxes"
+ },
+ {
+  "id": "st_0313",
+  "date": "2026-10-15",
+  "amount": 99,
+  "vendor": "Quartz Logistics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0314",
+  "date": "2026-10-15",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0339",
+  "date": "2026-10-15",
+  "amount": 499,
+  "vendor": "Orbit Analytics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0340",
+  "date": "2026-10-15",
+  "amount": -14.77,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0265",
+  "date": "2026-10-16",
+  "amount": -226.86,
+  "vendor": "Notion",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0287",
+  "date": "2026-10-16",
+  "amount": 499,
+  "vendor": "Copperline",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0288",
+  "date": "2026-10-16",
+  "amount": -14.77,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0319",
+  "date": "2026-10-17",
+  "amount": 99,
+  "vendor": "Quartz Logistics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0320",
+  "date": "2026-10-17",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0282",
+  "date": "2026-10-18",
+  "amount": -880.89,
+  "vendor": "Team dinner: Trattoria Uno",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0284",
+  "date": "2026-10-18",
+  "amount": 312.4,
+  "vendor": "Datadog",
+  "source": "Card",
+  "account": "Company card",
+  "note": "Refund: downgraded plan"
+ },
+ {
+  "id": "ba_0257",
+  "date": "2026-10-19",
+  "amount": -9000,
+  "vendor": "Contract designer",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Brand and website"
+ },
+ {
+  "id": "st_0309",
+  "date": "2026-10-19",
+  "amount": 99,
+  "vendor": "Bright Path Health",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0310",
+  "date": "2026-10-19",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0278",
+  "date": "2026-10-20",
+  "amount": -87.97,
+  "vendor": "Uber",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0301",
+  "date": "2026-10-20",
+  "amount": 199,
+  "vendor": "Maple & Co",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0302",
+  "date": "2026-10-20",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0329",
+  "date": "2026-10-20",
+  "amount": 499,
+  "vendor": "Bright Path Health",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0330",
+  "date": "2026-10-20",
+  "amount": -14.77,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0264",
+  "date": "2026-10-21",
+  "amount": -341.88,
+  "vendor": "Figma",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0315",
+  "date": "2026-10-21",
+  "amount": 99,
+  "vendor": "Quartz Logistics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0316",
+  "date": "2026-10-21",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0325",
+  "date": "2026-10-21",
+  "amount": 199,
+  "vendor": "Fernhill Media",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0326",
+  "date": "2026-10-21",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0277",
+  "date": "2026-10-22",
+  "amount": -80.94,
+  "vendor": "Uber",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0297",
+  "date": "2026-10-23",
+  "amount": 199,
+  "vendor": "Harbor Robotics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0298",
+  "date": "2026-10-23",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0303",
+  "date": "2026-10-23",
+  "amount": 99,
+  "vendor": "Quartz Logistics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0304",
+  "date": "2026-10-23",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0270",
+  "date": "2026-10-24",
+  "amount": -198.73,
+  "vendor": "Linear",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0299",
+  "date": "2026-10-24",
+  "amount": 999,
+  "vendor": "Fernhill Media",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0300",
+  "date": "2026-10-24",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0289",
+  "date": "2026-10-25",
+  "amount": 199,
+  "vendor": "Hillside Studio",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0290",
+  "date": "2026-10-25",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0307",
+  "date": "2026-10-25",
+  "amount": 597,
+  "vendor": "Quartz Logistics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0308",
+  "date": "2026-10-25",
+  "amount": -17.61,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0305",
+  "date": "2026-10-26",
+  "amount": 999,
+  "vendor": "Quartz Logistics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0306",
+  "date": "2026-10-26",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0269",
+  "date": "2026-10-27",
+  "amount": -401.57,
+  "vendor": "Vercel",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0272",
+  "date": "2026-10-27",
+  "amount": -1381.52,
+  "vendor": "United Airlines",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0276",
+  "date": "2026-10-27",
+  "amount": -304.92,
+  "vendor": "Marriott",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ba_0258",
+  "date": "2026-10-28",
+  "amount": 5293.23,
+  "vendor": "Treasury interest",
+  "source": "Bank",
+  "account": "Treasury"
+ },
+ {
+  "id": "ba_0343",
+  "date": "2026-11-01",
+  "amount": -55562,
+  "vendor": "Gusto",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Payroll and payroll taxes"
+ },
+ {
+  "id": "ba_0348",
+  "date": "2026-11-02",
+  "amount": -150000,
+  "vendor": "Transfer to Checking",
+  "source": "Bank",
+  "account": "Treasury"
+ },
+ {
+  "id": "ba_0349",
+  "date": "2026-11-02",
+  "amount": 150000,
+  "vendor": "Transfer from Treasury",
+  "source": "Bank",
+  "account": "Checking"
+ },
+ {
+  "id": "st_0376",
+  "date": "2026-11-02",
+  "amount": 99,
+  "vendor": "Copperline",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0377",
+  "date": "2026-11-02",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0384",
+  "date": "2026-11-02",
+  "amount": 199,
+  "vendor": "Tidewater Labs",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0385",
+  "date": "2026-11-02",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0345",
+  "date": "2026-11-03",
+  "amount": -9000,
+  "vendor": "Main Street Cowork",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Office membership"
+ },
+ {
+  "id": "ca_0356",
+  "date": "2026-11-03",
+  "amount": -1028.02,
+  "vendor": "OpenAI",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0341",
+  "date": "2026-11-03",
+  "amount": -10837.7,
+  "vendor": "Payout to Checking",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0342",
+  "date": "2026-11-04",
+  "amount": 10837.7,
+  "vendor": "STRIPE TRANSFER",
+  "source": "Bank",
+  "account": "Checking"
+ },
+ {
+  "id": "ca_0360",
+  "date": "2026-11-04",
+  "amount": -989.79,
+  "vendor": "Datadog",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0369",
+  "date": "2026-11-04",
+  "amount": -52.76,
+  "vendor": "Local Coffee Roasters",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ba_0448",
+  "date": "2026-11-05",
+  "amount": -18917.47,
+  "vendor": "CARD PAYMENT - THANK YOU",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Company card statement 2026-10"
+ },
+ {
+  "id": "ca_0449",
+  "date": "2026-11-05",
+  "amount": 18917.47,
+  "vendor": "Payment received",
+  "source": "Card",
+  "account": "Company card",
+  "note": "Statement payment"
+ },
+ {
+  "id": "st_0386",
+  "date": "2026-11-05",
+  "amount": 999,
+  "vendor": "Copperline",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0387",
+  "date": "2026-11-05",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0363",
+  "date": "2026-11-06",
+  "amount": -781.96,
+  "vendor": "United Airlines",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0355",
+  "date": "2026-11-07",
+  "amount": -444.88,
+  "vendor": "Google Workspace",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0370",
+  "date": "2026-11-07",
+  "amount": -57.29,
+  "vendor": "Local Coffee Roasters",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0402",
+  "date": "2026-11-07",
+  "amount": 999,
+  "vendor": "Bright Path Health",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0403",
+  "date": "2026-11-07",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0416",
+  "date": "2026-11-08",
+  "amount": 199,
+  "vendor": "Tidewater Labs",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0417",
+  "date": "2026-11-08",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0424",
+  "date": "2026-11-08",
+  "amount": 2997,
+  "vendor": "Orbit Analytics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0425",
+  "date": "2026-11-08",
+  "amount": -87.21,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0430",
+  "date": "2026-11-08",
+  "amount": 99,
+  "vendor": "Harbor Robotics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0431",
+  "date": "2026-11-08",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0438",
+  "date": "2026-11-08",
+  "amount": 199,
+  "vendor": "Harbor Robotics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0439",
+  "date": "2026-11-08",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0378",
+  "date": "2026-11-09",
+  "amount": 199,
+  "vendor": "Tidewater Labs",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0379",
+  "date": "2026-11-09",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0406",
+  "date": "2026-11-09",
+  "amount": 499,
+  "vendor": "Harbor Robotics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0407",
+  "date": "2026-11-09",
+  "amount": -14.77,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0346",
+  "date": "2026-11-10",
+  "amount": -1500,
+  "vendor": "Ledger & Co Accounting",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Bookkeeping"
+ },
+ {
+  "id": "st_0394",
+  "date": "2026-11-10",
+  "amount": 999,
+  "vendor": "Fernhill Media",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0395",
+  "date": "2026-11-10",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0432",
+  "date": "2026-11-10",
+  "amount": 99,
+  "vendor": "Maple & Co",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0433",
+  "date": "2026-11-10",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0367",
+  "date": "2026-11-11",
+  "amount": -77.93,
+  "vendor": "Sweetgreen",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0390",
+  "date": "2026-11-11",
+  "amount": 199,
+  "vendor": "Copperline",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0391",
+  "date": "2026-11-11",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0400",
+  "date": "2026-11-11",
+  "amount": 199,
+  "vendor": "Fernhill Media",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0401",
+  "date": "2026-11-11",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0358",
+  "date": "2026-11-12",
+  "amount": -374.94,
+  "vendor": "Vercel",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0366",
+  "date": "2026-11-12",
+  "amount": -29.85,
+  "vendor": "Uber",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0372",
+  "date": "2026-11-12",
+  "amount": -544.92,
+  "vendor": "Team dinner: Trattoria Uno",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0380",
+  "date": "2026-11-12",
+  "amount": 499,
+  "vendor": "Tidewater Labs",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0381",
+  "date": "2026-11-12",
+  "amount": -14.77,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0414",
+  "date": "2026-11-12",
+  "amount": 999,
+  "vendor": "Maple & Co",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0415",
+  "date": "2026-11-12",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0354",
+  "date": "2026-11-13",
+  "amount": -334.99,
+  "vendor": "Notion",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0373",
+  "date": "2026-11-13",
+  "amount": -432.49,
+  "vendor": "Team dinner: Trattoria Uno",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0422",
+  "date": "2026-11-13",
+  "amount": 999,
+  "vendor": "Quartz Logistics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0423",
+  "date": "2026-11-13",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0374",
+  "date": "2026-11-14",
+  "amount": 99,
+  "vendor": "Copperline",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0375",
+  "date": "2026-11-14",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0418",
+  "date": "2026-11-14",
+  "amount": 999,
+  "vendor": "Copperline",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0419",
+  "date": "2026-11-14",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0420",
+  "date": "2026-11-14",
+  "amount": 99,
+  "vendor": "Fernhill Media",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0421",
+  "date": "2026-11-14",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0434",
+  "date": "2026-11-14",
+  "amount": 499,
+  "vendor": "Orbit Analytics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0435",
+  "date": "2026-11-14",
+  "amount": -14.77,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0344",
+  "date": "2026-11-15",
+  "amount": -55204,
+  "vendor": "Gusto",
+  "source": "Bank",
+  "account": "Checking",
+  "note": "Payroll and payroll taxes"
+ },
+ {
+  "id": "ca_0351",
+  "date": "2026-11-15",
+  "amount": -564.9,
+  "vendor": "GitHub",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0353",
+  "date": "2026-11-15",
+  "amount": -414.64,
+  "vendor": "Figma",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0350",
+  "date": "2026-11-16",
+  "amount": -2808.47,
+  "vendor": "AWS",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0361",
+  "date": "2026-11-16",
+  "amount": -752.49,
+  "vendor": "United Airlines",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0362",
+  "date": "2026-11-16",
+  "amount": -1295.66,
+  "vendor": "United Airlines",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0352",
+  "date": "2026-11-17",
+  "amount": -443.55,
+  "vendor": "Slack",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0357",
+  "date": "2026-11-17",
+  "amount": -1477.19,
+  "vendor": "Anthropic",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0410",
+  "date": "2026-11-17",
+  "amount": 999,
+  "vendor": "Bright Path Health",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0411",
+  "date": "2026-11-17",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0426",
+  "date": "2026-11-17",
+  "amount": 199,
+  "vendor": "Orbit Analytics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0427",
+  "date": "2026-11-17",
+  "amount": -6.07,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0436",
+  "date": "2026-11-17",
+  "amount": 99,
+  "vendor": "Harbor Robotics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0437",
+  "date": "2026-11-17",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0388",
+  "date": "2026-11-18",
+  "amount": 999,
+  "vendor": "Maple & Co",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0389",
+  "date": "2026-11-18",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0404",
+  "date": "2026-11-18",
+  "amount": 99,
+  "vendor": "Orbit Analytics",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0405",
+  "date": "2026-11-18",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ba_0347",
+  "date": "2026-11-20",
+  "amount": 4674.67,
+  "vendor": "Treasury interest",
+  "source": "Bank",
+  "account": "Treasury"
+ },
+ {
+  "id": "ca_0359",
+  "date": "2026-11-21",
+  "amount": -126.85,
+  "vendor": "Linear",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0382",
+  "date": "2026-11-21",
+  "amount": 99,
+  "vendor": "Tidewater Labs",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0383",
+  "date": "2026-11-21",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0396",
+  "date": "2026-11-21",
+  "amount": 999,
+  "vendor": "Maple & Co",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0397",
+  "date": "2026-11-21",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0364",
+  "date": "2026-11-22",
+  "amount": -867.47,
+  "vendor": "Marriott",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0365",
+  "date": "2026-11-24",
+  "amount": -48.38,
+  "vendor": "Uber",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0371",
+  "date": "2026-11-24",
+  "amount": -405.86,
+  "vendor": "Team dinner: Trattoria Uno",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "st_0392",
+  "date": "2026-11-24",
+  "amount": 499,
+  "vendor": "Copperline",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0393",
+  "date": "2026-11-24",
+  "amount": -14.77,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0408",
+  "date": "2026-11-24",
+  "amount": 597,
+  "vendor": "Tidewater Labs",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0409",
+  "date": "2026-11-24",
+  "amount": -17.61,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "ca_0368",
+  "date": "2026-11-25",
+  "amount": -40.21,
+  "vendor": "Sweetgreen",
+  "source": "Card",
+  "account": "Company card"
+ },
+ {
+  "id": "ca_0450",
+  "date": "2026-11-25",
+  "amount": -129.0,
+  "vendor": "Figma",
+  "source": "Card",
+  "account": "Company card",
+  "note": "Annual add-on",
+  "pending": true
+ },
+ {
+  "id": "st_0412",
+  "date": "2026-11-25",
+  "amount": 999,
+  "vendor": "Hillside Studio",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0413",
+  "date": "2026-11-25",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0428",
+  "date": "2026-11-25",
+  "amount": 999,
+  "vendor": "Hillside Studio",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0429",
+  "date": "2026-11-25",
+  "amount": -29.27,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ },
+ {
+  "id": "st_0398",
+  "date": "2026-11-26",
+  "amount": 99,
+  "vendor": "Fernhill Media",
+  "source": "Stripe",
+  "account": "Stripe balance",
+  "note": "Subscription"
+ },
+ {
+  "id": "st_0399",
+  "date": "2026-11-26",
+  "amount": -3.17,
+  "vendor": "Stripe fees",
+  "source": "Stripe",
+  "account": "Stripe balance"
+ }
+]

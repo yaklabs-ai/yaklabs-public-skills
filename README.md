@@ -15,6 +15,7 @@ repos. Each is a self-contained directory under [`skills/`](skills/): a `SKILL.m
 | Skill | What it does |
 | --- | --- |
 | [`experimental-architecture-stress-test`](skills/experimental-architecture-stress-test/) | Validate a feature's architecture *before* implementation: draft it concretely, adversarially stress it across green/yellow/red flows, challenge its assumptions against prior art, review it from five reviewer perspectives (end-user, developer-experience, architect, security, cost), and render a keep/revise/redesign verdict that clusters findings by root cause. Ships the five reviewer personas and a multi-agent orchestration script. |
+| [`company-money-dashboard`](skills/company-money-dashboard/) | Build a private, self-refreshing dashboard of a company's money in and money out from its bank, corporate cards, billing (e.g. Stripe) and accounting tools: cash, spend by category, revenue, burn and an editable runway projection. Keeps transfers, card bill payments and investor money out of spend, reconciles every account against its reported balance, asks only about the vendors it cannot place, and keeps a short cash/burn/runway snapshot in agent memory so later sessions start from current numbers. Ships a stdlib `build.py`, a CSV importer and invented sample data (`python3 scripts/build.py assets/sample`). |
 
 ## Using a skill
 

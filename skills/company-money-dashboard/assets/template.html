@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Money in, money out</title>
+<style>
+  :root{--bg:#f6f6f3;--card:#fff;--ink:#1c1c1a;--mute:#6f6f69;--line:#e7e6e0;--soft:#f1f0eb;
+        --in:#2e8b57;--out:#c0533a;--accent:#2d5b8a;--warn:#b7791f}
+  @media (prefers-color-scheme:dark){:root{--bg:#141413;--card:#1d1d1b;--ink:#ecebe6;--mute:#a3a29b;--line:#2e2e2b;--soft:#262624;
+        --in:#5cbf86;--out:#e07a5f;--accent:#7fa7d6;--warn:#e0b25f}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Inter","Segoe UI",sans-serif}
+  .wrap{max-width:1120px;margin:0 auto;padding:28px 24px 64px}
+  h1{font-size:20px;margin:0;letter-spacing:-.01em}
+  h2{font-size:15px;margin:0 0 2px}
+  .mute{color:var(--mute)} .small{font-size:12px}
+  .story{font-size:17px;line-height:1.55;margin:14px 0 18px;max-width:880px}
+  .story b{font-weight:650}
+  .grid{display:grid;gap:12px}
+  .kpis{grid-template-columns:repeat(4,1fr)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  .kpi .label{color:var(--mute);font-size:12px}
+  .kpi .val{font-size:26px;font-weight:650;margin:2px 0;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+  .kpi .note{color:var(--mute);font-size:12px}
+  .tabs{display:flex;gap:4px;margin:22px 0 12px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+  .tab{appearance:none;border:0;background:none;font:inherit;color:var(--mute);padding:8px 12px;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}
+  .tab[aria-selected=true]{color:var(--ink);border-color:var(--ink);font-weight:600}
+  .panel{display:none}.panel.on{display:block}
+  .two{grid-template-columns:1fr 1fr}
+  .sec{margin-top:12px}
+  table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+  th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);font-size:13px;vertical-align:middle}
+  th{color:var(--mute);font-weight:500;font-size:12px}
+  tr:last-child td{border-bottom:0}
+  .num{text-align:right;white-space:nowrap}
+  .total td{font-weight:650;border-top:1px solid var(--ink)}
+  .pill{display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;background:var(--soft);color:var(--mute)}
+  .barcell{width:34%}
+  .bar{height:8px;border-radius:4px;background:var(--accent);opacity:.85}
+  .in{color:var(--in)} .out{color:var(--out)}
+  .controls{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0}
+  .controls label{font-size:12px;color:var(--mute);display:block;margin-bottom:3px}
+  .controls input{width:100%;padding:7px 9px;border:1px solid var(--line);border-radius:8px;font:inherit;background:var(--card);color:var(--ink)}
+  select{padding:6px 8px;border:1px solid var(--line);border-radius:8px;font:inherit;background:var(--card);color:var(--ink)}
+  .scroll{max-height:520px;overflow:auto}
+  .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  .between{justify-content:space-between}
+  .callout{border-left:3px solid var(--accent);padding:10px 14px;background:var(--soft);border-radius:6px;font-size:13px}
+  .callout.warn{border-color:var(--warn)}
+  .callout ul{margin:4px 0 0;padding-left:18px}
+  svg text{font:11px -apple-system,BlinkMacSystemFont,"Inter",sans-serif;fill:var(--mute)}
+  a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+  .cell-heat{border-radius:4px;padding:2px 6px;display:inline-block;min-width:60px}
+  .empty{color:var(--mute);font-size:13px;padding:12px 0}
+  @media (max-width:860px){.kpis{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}.controls{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="row between">
+    <h1 id="title">Money in, money out</h1>
+    <div class="small mute" id="asof"></div>
+  </div>
+  <p class="story" id="story"></p>
+  <div class="callout warn" id="warnings" style="display:none;margin-bottom:14px"></div>
+  <div class="grid kpis" id="kpis"></div>
+
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" data-t="overview">Overview</button>
+    <button class="tab" role="tab" data-t="spending">Spending</button>
+    <button class="tab" role="tab" data-t="revenue">Revenue</button>
+    <button class="tab" role="tab" data-t="runway">Runway</button>
+    <button class="tab" role="tab" data-t="tx">All transactions</button>
+  </div>
+
+  <div class="panel" id="p-overview">
+    <div class="grid two">
+      <div class="card">
+        <h2>Money in and out, by month</h2>
+        <div class="small mute">Operating money only: no investor money and no moves between your own accounts.</div>
+        <div id="inout"></div>
+      </div>
+      <div class="card">
+        <div class="row between"><h2>Where the money went</h2><select id="topMonth" aria-label="Show one month"></select></div>
+        <div class="small mute" id="topSub"></div>
+        <table id="topCats" style="margin-top:8px"></table>
+      </div>
+    </div>
+    <div class="card sec">
+      <h2>Last 7 days</h2><div class="small mute" id="recentSub"></div>
+      <table id="recent" style="margin-top:6px"></table>
+    </div>
+  </div>
+
+  <div class="panel" id="p-spending">
+    <div class="card">
+      <h2>Spend by category and month</h2>
+      <div class="small mute">Bank payments, card spend and reimbursements. Darker cells are bigger amounts. Click a category to see its vendors.</div>
+      <div class="scroll" style="margin-top:8px"><table id="catMonth"></table></div>
+    </div>
+    <div class="card sec">
+      <div class="row between"><div><h2 id="vendTitle">Vendors</h2><div class="small mute" id="vendSub"></div></div>
+        <select id="vendCat" aria-label="Category"></select></div>
+      <div class="scroll" style="margin-top:6px"><table id="vendors"></table></div>
+    </div>
+  </div>
+
+  <div class="panel" id="p-revenue">
+    <div class="grid two" id="revGrid">
+      <div class="card">
+        <h2>Money in, by month</h2>
+        <div class="small mute">Cash that actually arrived.</div>
+        <table id="inTable" style="margin-top:8px"></table>
+      </div>
+      <div class="card" id="subsCard">
+        <h2>Recurring revenue</h2>
+        <div class="small mute">From your billing system.</div>
+        <table id="subs" style="margin-top:8px"></table>
+        <div class="callout" id="subsNote" style="margin-top:10px;display:none"></div>
+      </div>
+    </div>
+    <div class="card sec">
+      <h2>Payments received</h2>
+      <div class="small mute">Every payment counted as money in, newest first.</div>
+      <div class="scroll"><table id="custTable" style="margin-top:6px"></table></div>
+    </div>
+  </div>
+
+  <div class="panel" id="p-runway">
+    <div class="card">
+      <h2>How long the cash lasts</h2>
+      <div class="small mute">Starts from today's cash. The defaults repeat last month. Change them to try a scenario, such as a new hire.</div>
+      <div class="controls">
+        <div><label for="burn">Monthly spend</label><input id="burn" type="number" step="1000"></div>
+        <div><label for="burnG">Spend grows each month by (%)</label><input id="burnG" type="number" step="1" value="0"></div>
+        <div><label for="hire">Extra monthly cost, e.g. a hire</label><input id="hire" type="number" step="1000" value="0"></div>
+        <div><label for="rev">Monthly money in</label><input id="rev" type="number" step="100"></div>
+        <div><label for="revG">Money in grows each month by (%)</label><input id="revG" type="number" step="1" value="0"></div>
+        <div><label for="hireStart">Extra cost starts</label><input id="hireStart" type="month"></div>
+      </div>
+      <div style="font-size:17px;margin:4px 0 8px" id="runwayText"></div>
+      <div id="proj"></div>
+    </div>
+    <div class="card sec">
+      <h2>Not counted as spend or money in</h2>
+      <div class="small mute">Investor money, loans, card bill payments and moves between your own accounts. They change the cash balance but are not running costs.</div>
+      <table id="finTable" style="margin-top:8px"></table>
+    </div>
+  </div>
+
+  <div class="panel" id="p-tx">
+    <div class="card">
+      <div class="row between">
+        <div><h2>All transactions</h2><div class="small mute" id="txSub"></div></div>
+        <div class="row"><select id="fMonth" aria-label="Month"></select><select id="fCat" aria-label="Category"></select><select id="fSrc" aria-label="Source"></select></div>
+      </div>
+      <div class="scroll" style="margin-top:6px"><table id="txTable"></table></div>
+    </div>
+  </div>
+
+  <p class="small mute" style="margin-top:22px" id="footer"></p>
+</div>
+
+<script>
+const S = /*__DATA__*/null;
+const $ = id => document.getElementById(id);
+const SYM = (() => { try { return (0).toLocaleString("en-US",{style:"currency",currency:S.currency||"USD"}).replace(/[\d.,\s]/g,""); } catch(e) { return "$"; } })();
+const fmt = (n, d=0) => (n<0?"-":"") + SYM + Math.abs(n).toLocaleString("en-US",{maximumFractionDigits:d,minimumFractionDigits:d});
+const short = n => { const a=Math.abs(n); const s = a>=1e6? (a/1e6).toFixed(2)+"M" : a>=1e3? (a/1e3).toFixed(a>=1e5?0:1)+"K" : a.toFixed(0); return (n<0?"-":"")+SYM+s; };
+const mName = (m, long) => new Date(m+"-15T12:00").toLocaleString("en-US",{month:long?"long":"short"});
+const mYear = m => new Date(m+"-15T12:00").toLocaleString("en-US",{month:"short",year:"numeric"});
+const dShort = d => new Date(d+"T12:00").toLocaleString("en-US",{month:"short",day:"numeric"});
+const sum = o => Object.values(o||{}).reduce((a,b)=>a+b,0);
+const el = (tag, attrs={}, text="") => { const e=document.createElementNS("http://www.w3.org/2000/svg",tag); for(const k in attrs) e.setAttribute(k,attrs[k]); if(text) e.textContent=text; return e; };
+const esc = s => String(s??"").replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const safeUrl = u => /^https?:\/\//i.test(u||"") ? u : "";
+const plural = (n, w) => `${n} ${w}${n===1?"":"s"}`;
+
+const cur = S.current_month, last = S.last_full_month;
+const outM = m => sum(S.out_by[m]);
+const inM = m => sum(S.in_by[m]);
+const revM = m => (S.revenue_categories||[]).reduce((a,k)=>a+((S.in_by[m]||{})[k]||0),0);
+const net = outM(last) - inM(last);
+const burning = net > 0;
+const runwayMo = burning ? S.cash.total / net : Infinity;
+// Add whole months to the as-of date. Returns null for "never" so nothing builds an invalid date.
+const addMonths = n => { if(!isFinite(n)) return null; const d=new Date(S.today.slice(0,7)+"-15T12:00"); d.setMonth(d.getMonth()+Math.floor(n)); return d.toISOString().slice(0,7); };
+const runwayLabel = () => !burning ? "Not burning" : runwayMo >= 120 ? "10+ years" : `${Math.floor(runwayMo)} months`;
+const cats = Object.keys(S.cat_totals);
+
+// ---------- header ----------
+document.title = S.title; $("title").textContent = S.title;
+$("asof").textContent = `Data as of ${dShort(S.today)} · built ${S.generated}`;
+const curTxt = cur!==last ? ` So far in ${mName(cur,true)}: <b>${short(outM(cur))}</b> out, <b>${short(inM(cur))}</b> in.` : "";
+$("story").innerHTML = burning
+  ? `You have <b>${short(S.cash.total)}</b> in the bank. In ${mName(last,true)} you spent <b>${short(outM(last))}</b> and brought in <b>${short(inM(last))}</b>, `+
+    `so cash went down by <b>${short(net)}</b>. At that pace the cash lasts <b>${runwayLabel()}</b>${runwayMo<120?`, until about ${mYear(addMonths(runwayMo))}`:""}.`+curTxt
+  : `You have <b>${short(S.cash.total)}</b> in the bank. In ${mName(last,true)} you spent <b>${short(outM(last))}</b> and brought in <b>${short(inM(last))}</b>, `+
+    `so operations added <b>${short(-net)}</b> to cash. At that pace the cash does not run out.`+curTxt;
+
+if ((S.warnings||[]).length) { $("warnings").style.display="block"; $("warnings").innerHTML = `<b>Check before trusting these numbers</b><ul>${S.warnings.map(w=>`<li>${esc(w)}</li>`).join("")}</ul>`; }
+
+const topCatLast = Object.entries(S.out_by[last]||{}).sort((a,b)=>b[1]-a[1])[0];
+const acctNote = S.cash.accounts.slice().sort((a,b)=>b.balance-a.balance).slice(0,2).map(a=>`${short(a.balance)} ${esc(a.name)}`).join(" · ");
+const kpis = [
+  ["Cash", short(S.cash.total), (acctNote||"No accounts") + (S.cash.owed ? ` · ${short(S.cash.owed)} owed on cards` : "")],
+  [`Spent in ${mName(last,true)}`, short(outM(last)), topCatLast ? `Largest: ${esc(topCatLast[0])} ${short(topCatLast[1])}` : "Nothing spent"],
+  [`Money in, ${mName(last,true)}`, short(inM(last)), `${short(revM(last))} from customers`],
+  ["Runway", runwayLabel(), burning ? `at ${mName(last,true)}'s net burn of ${short(net)}` : `money in covered money out in ${mName(last,true)}`],
+];
+$("kpis").innerHTML = kpis.map(k=>`<div class="card kpi"><div class="label">${k[0]}</div><div class="val">${k[1]}</div><div class="note">${k[2]}</div></div>`).join("");
+
+// ---------- tabs ----------
+function show(t){ if(!$("p-"+t)) t="overview"; document.querySelectorAll(".tab").forEach(b=>b.setAttribute("aria-selected", b.dataset.t===t)); document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("on", p.id==="p-"+t)); try{history.replaceState(null,"","#"+t);}catch(e){} }
+document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>show(b.dataset.t)));
+show((location.hash||"#overview").slice(1));
+
+// ---------- overview: in vs out ----------
+(function(){
+  const W=520,H=250,P={l:52,r:8,t:18,b:40};
+  const max = Math.max(1, ...S.months.map(m=>Math.max(outM(m),inM(m))))*1.12;
+  const y = v => H-P.b - Math.max(v,0)/max*(H-P.t-P.b);
+  const svg = el("svg",{viewBox:`0 0 ${W} ${H}`,width:"100%"});
+  for(let i=0;i<=3;i++){ const v=max*i/3; svg.append(el("line",{x1:P.l,x2:W-P.r,y1:y(v),y2:y(v),stroke:"var(--line)"})); svg.append(el("text",{x:P.l-6,y:y(v)+4,"text-anchor":"end"},short(v))); }
+  const ms = S.months.slice(-8), bw=(W-P.l-P.r)/ms.length;
+  ms.forEach((m,i)=>{
+    const x0=P.l+i*bw, w=bw*0.28, mid=x0+bw*0.2+w+2;
+    [[outM(m),"var(--out)",x0+bw*0.2],[inM(m),"var(--in)",x0+bw*0.2+w+4]].forEach(([v,c,x])=>{
+      svg.append(el("rect",{x,y:y(v),width:w,height:Math.max(y(0)-y(v),1.5),fill:c,rx:3}));
+      svg.append(el("text",{x:x+w/2,y:y(v)-5,"text-anchor":"middle",style:`fill:${c};font-weight:600`},short(v)));
+    });
+    svg.append(el("text",{x:mid,y:H-22,"text-anchor":"middle",style:"fill:var(--ink)"},mName(m)+(m===cur?" (so far)":"")));
+    svg.append(el("text",{x:mid,y:H-8,"text-anchor":"middle"},"net "+short(inM(m)-outM(m))));
+  });
+  $("inout").append(svg);
+  $("inout").insertAdjacentHTML("beforeend",`<div class="small"><span class="out">■</span> Money out &nbsp; <span class="in">■</span> Money in${S.months.length>8?` &nbsp; <span class="mute">(last 8 months)</span>`:""}</div>`);
+})();
+
+// ---------- overview: where the money went (Total by default, or one month) ----------
+(function(){
+  const pick = $("topMonth");
+  pick.innerHTML = `<option value="">Total</option>` + S.months.slice().reverse().map(m=>`<option value="${m}">${mYear(m)}${m===cur?" (so far)":""}</option>`).join("");
+  function drawTop(){
+    const m = pick.value, by = {};
+    for (const mm of (m ? [m] : S.months)) for (const [c,v] of Object.entries(S.out_by[mm]||{})) by[c] = (by[c]||0) + v;
+    const e = Object.entries(by).sort((a,b)=>b[1]-a[1]);
+    const tot = sum(by), max = e.length? Math.max(e[0][1],1) : 1;
+    $("topSub").textContent = m
+      ? `${fmt(tot)} in ${mName(m,true)}${m===cur?" so far":""}, across ${e.length} ${e.length===1?"category":"categories"}.`
+      : `${fmt(tot)} since ${mYear(S.months[0])}, across ${e.length} ${e.length===1?"category":"categories"}.`;
+    $("topCats").innerHTML = e.length ? e.map(([c,v])=>`<tr><td>${esc(c)}</td><td class="barcell"><div class="bar" style="width:${Math.max(0,v/max*100).toFixed(1)}%"></div></td><td class="num">${short(v)}</td><td class="num mute">${(v/(tot||1)*100).toFixed(0)}%</td></tr>`).join("") : `<tr><td class="empty">No spending in this period.</td></tr>`;
+  }
+  pick.addEventListener("change", drawTop);
+  drawTop();
+})();
+
+// ---------- overview: last 7 days ----------
+(function(){
+  const since = new Date(S.today+"T12:00"); since.setDate(since.getDate()-7); const s=since.toISOString().slice(0,10);
+  const r = S.rows.filter(r=>(r.kind==="out"||r.kind==="in") && r.date>=s);
+  const o = r.filter(x=>x.kind==="out").reduce((a,x)=>a+x.amount,0), i = r.filter(x=>x.kind==="in").reduce((a,x)=>a+x.amount,0);
+  $("recentSub").textContent = `${plural(r.length,"transaction")} since ${dShort(s)}: ${fmt(o)} out, ${fmt(i)} in. Largest first.`;
+  if (!r.length) { $("recent").innerHTML = `<tr><td class="empty">Nothing in the last 7 days.</td></tr>`; return; }
+  const top = r.slice().sort((a,b)=>Math.abs(b.amount)-Math.abs(a.amount)).slice(0,12);
+  $("recent").innerHTML = `<tr><th>Date</th><th>Vendor or payer</th><th>Category</th><th class="num">Amount</th></tr>`+
+    top.map(x=>`<tr><td class="mute">${dShort(x.date)}</td><td>${esc(x.vendor)} <span class="pill">${esc(x.source)}</span>${x.pending?' <span class="pill">pending</span>':""}</td><td>${esc(x.category)}</td><td class="num ${x.kind==="in"?"in":""}">${x.kind==="in"?"+":""}${fmt(x.amount)}</td></tr>`).join("")
+    + (r.length>12? `<tr><td colspan="4" class="small"><a href="#tx" id="seeAll">See all ${r.length} →</a></td></tr>`:"");
+  const sa=$("seeAll"); if(sa) sa.addEventListener("click",e=>{e.preventDefault(); show("tx");});
+})();
+
+// ---------- spending: category x month ----------
+(function(){
+  const max = Math.max(1, ...cats.flatMap(c=>S.months.map(m=>(S.out_by[m]||{})[c]||0)));
+  const heat = v => v>0? `background:color-mix(in srgb, var(--accent) ${Math.round(8+v/max*50)}%, transparent)` : "";
+  const tot = sum(S.cat_totals);
+  const head = `<tr><th>Category</th>${S.months.map(m=>`<th class="num">${mName(m)}${m===cur?" (so far)":""}</th>`).join("")}<th class="num">Total</th><th class="num">Share</th></tr>`;
+  const body = cats.map(c=>`<tr data-c="${esc(c)}" style="cursor:pointer"><td>${esc(c)}</td>${S.months.map(m=>{const v=(S.out_by[m]||{})[c]||0; return `<td class="num"><span class="cell-heat" style="${heat(v)}">${v?short(v):"–"}</span></td>`;}).join("")}<td class="num"><b>${short(S.cat_totals[c])}</b></td><td class="num mute">${(S.cat_totals[c]/(tot||1)*100).toFixed(0)}%</td></tr>`).join("");
+  const foot = `<tr class="total"><td>Total</td>${S.months.map(m=>`<td class="num">${short(outM(m))}</td>`).join("")}<td class="num">${short(tot)}</td><td></td></tr>`;
+  $("catMonth").innerHTML = cats.length ? head+body+foot : `<tr><td class="empty">No spending yet.</td></tr>`;
+  $("catMonth").querySelectorAll("tr[data-c]").forEach(tr=>tr.addEventListener("click",()=>{ $("vendCat").value=tr.dataset.c; drawVendors(); $("vendTitle").scrollIntoView({behavior:"smooth"}); }));
+  $("vendCat").innerHTML = `<option value="">All categories</option>`+cats.map(c=>`<option value="${esc(c)}">${esc(c)}</option>`).join("");
+  $("vendCat").addEventListener("change", drawVendors);
+})();
+function drawVendors(){
+  const c = $("vendCat").value;
+  const v = S.vendors.filter(x=>!c||x[1]===c);
+  const t = v.reduce((a,x)=>a+x[3],0);
+  $("vendTitle").textContent = c? `Vendors in ${c}` : "Biggest vendors";
+  $("vendSub").textContent = `${plural(v.length,"vendor")}, ${fmt(t)} since ${mYear(S.months[0])}.`;
+  $("vendors").innerHTML = `<tr><th>Vendor</th><th>Category</th><th>Paid via</th><th class="num">Payments</th><th class="num">Total</th></tr>`+
+    v.slice(0,c?200:40).map(x=>`<tr><td>${esc(x[0])}</td><td>${esc(x[1])}</td><td class="mute">${esc(x[2])}</td><td class="num">${x[4]}</td><td class="num">${fmt(x[3])}</td></tr>`).join("");
+}
+drawVendors();
+
+// ---------- revenue ----------
+(function(){
+  const kinds = [...new Set(S.months.flatMap(m=>Object.keys(S.in_by[m]||{})))].sort((a,b)=>(S.revenue_categories.includes(b)-S.revenue_categories.includes(a))||a.localeCompare(b));
+  const head = `<tr><th></th>${S.months.map(m=>`<th class="num">${mName(m)}${m===cur?" (so far)":""}</th>`).join("")}</tr>`;
+  const body = kinds.map(k=>`<tr><td>${esc(k)}</td>${S.months.map(m=>`<td class="num">${fmt((S.in_by[m]||{})[k]||0)}</td>`).join("")}</tr>`).join("");
+  $("inTable").innerHTML = kinds.length ? head+body+`<tr class="total"><td>Total</td>${S.months.map(m=>`<td class="num">${fmt(inM(m))}</td>`).join("")}</tr>` : `<tr><td class="empty">No money in yet.</td></tr>`;
+  const R = S.revenue;
+  if (!R) { $("subsCard").style.display="none"; $("revGrid").style.gridTemplateColumns="1fr"; }
+  else {
+    const line = (l,v) => v==null||v==="" ? "" : `<tr><td>${l}</td><td class="num"><b>${v}</b></td></tr>`;
+    $("subs").innerHTML = line("Billing every month today", R.mrr!=null?fmt(R.mrr)+"/mo":null) + line("Paying customers", R.active_customers)
+      + line("On a free trial", R.trialing) + line("If every trial converts", R.trial_value!=null?"+"+fmt(R.trial_value)+"/mo":null);
+    if (R.note) { $("subsNote").style.display="block"; $("subsNote").textContent = R.note; }
+  }
+  const pays = S.rows.filter(r=>r.kind==="in");
+  $("custTable").innerHTML = pays.length ? `<tr><th>Date</th><th>Payer</th><th>Counted as</th><th class="num">Amount</th></tr>`+
+    pays.map(r=>`<tr><td class="mute">${dShort(r.date)}</td><td>${esc(r.vendor)} <span class="pill">${esc(r.source)}</span></td><td>${esc(r.category)}</td><td class="num">${fmt(r.amount,2)}</td></tr>`).join("") : `<tr><td class="empty">No payments received yet.</td></tr>`;
+})();
+
+// ---------- runway ----------
+$("burn").value = Math.round(outM(last)/1000)*1000;
+$("rev").value = Math.round(inM(last));
+$("hireStart").value = addMonths(3);
+function project(){
+  const burn=+$("burn").value||0, bg=(+$("burnG").value||0)/100, rev=+$("rev").value||0, rg=(+$("revG").value||0)/100;
+  const hire=+$("hire").value||0, hs=$("hireStart").value, N=120;
+  let cash=S.cash.total, pts=[[S.today.slice(0,7),cash]], out=null; const d=new Date(S.today.slice(0,7)+"-15T12:00");
+  for(let i=1;i<=N;i++){ d.setMonth(d.getMonth()+1); const m=d.toISOString().slice(0,7);
+    cash -= burn*Math.pow(1+bg,i-1)+(hs&&m>=hs?hire:0) - rev*Math.pow(1+rg,i-1);
+    pts.push([m,cash]); if(cash<=0){ out=[m,i]; break; } }
+  const W=1060,H=240,P={l:60,r:12,t:12,b:26};
+  let max=Math.max(...pts.map(p=>p[1]))*1.05, min=Math.min(0,...pts.map(p=>p[1]));
+  if (!(max>min)) max = min + 1;
+  const x=i=>P.l+i/Math.max(pts.length-1,1)*(W-P.l-P.r), y=v=>H-P.b-(v-min)/(max-min)*(H-P.t-P.b);
+  const svg=el("svg",{viewBox:`0 0 ${W} ${H}`,width:"100%"});
+  for(let i=0;i<=4;i++){const v=min+(max-min)*i/4; svg.append(el("line",{x1:P.l,x2:W-P.r,y1:y(v),y2:y(v),stroke:"var(--line)"})); svg.append(el("text",{x:P.l-6,y:y(v)+4,"text-anchor":"end"},short(v)));}
+  svg.append(el("path",{d:pts.map((p,i)=>(i?"L":"M")+x(i)+" "+y(p[1])).join(" "),fill:"none",stroke:"var(--accent)","stroke-width":2.5}));
+  const step = Math.max(6, Math.ceil(pts.length/10/6)*6);
+  pts.forEach((p,i)=>{ if(i%step===0) svg.append(el("text",{x:x(i),y:H-8,"text-anchor":i===0?"start":x(i)>W-P.r-30?"end":"middle"},mYear(p[0]))); });
+  $("proj").innerHTML=""; $("proj").append(svg);
+  const grows = pts.length>1 && pts[pts.length-1][1] >= pts[0][1];
+  $("runwayText").innerHTML = out ? `Cash runs out in <b>${mYear(out[0])}</b>, ${out[1]} months from now.`
+    : grows ? `Cash grows at these numbers: money in covers money out.` : `Cash lasts more than 10 years at these numbers.`;
+}
+["burn","burnG","rev","revG","hire","hireStart"].forEach(i=>$(i).addEventListener("input",project));
+project();
+
+(function(){
+  const R=S.rows, items=[];
+  R.filter(r=>r.kind==="financing").sort((a,b)=>a.date<b.date?-1:1).forEach(r=>items.push([`${esc(r.category)}: ${esc(r.vendor)}`,r.amount,dShort(r.date)]));
+  const gains=R.filter(r=>r.kind==="unrealized").reduce((a,r)=>a+r.amount,0);
+  if(gains) items.push(["Investment gains (market value rose; becomes cash only when sold or withdrawn)",gains,""]);
+  const groups={}; R.filter(r=>r.kind==="transfer").forEach(r=>{ const g=groups[r.category]||(groups[r.category]={net:0,moved:0,n:0}); g.net+=r.amount; g.moved+=Math.abs(r.amount); g.n++; });
+  Object.entries(groups).forEach(([c,g])=>items.push([`${esc(c)} (${plural(g.n,"movement")}, ${short(g.moved/2)} each way if both sides are listed)`,g.net,""]));
+  $("finTable").innerHTML = items.length ? `<tr><th>What</th><th>When</th><th class="num">Net cash effect</th></tr>`+items.map(x=>`<tr><td>${x[0]}</td><td class="mute">${x[2]}</td><td class="num ${x[1]>0?"in":""}">${fmt(x[1])}</td></tr>`).join("") : `<tr><td class="empty">Nothing like that in this period.</td></tr>`;
+})();
+
+// ---------- transactions ----------
+(function(){
+  const tx=S.rows.filter(r=>r.kind==="out"||r.kind==="in");
+  const opt=(id,label,vals,f=v=>v)=>{$(id).innerHTML=`<option value="">${label}</option>`+vals.map(v=>`<option value="${esc(v)}">${esc(f(v))}</option>`).join("");};
+  opt("fMonth","All months",S.months.slice().reverse(),mYear); opt("fCat","All categories",[...new Set(tx.map(r=>r.category))].sort()); opt("fSrc","All sources",[...new Set(tx.map(r=>r.source))].sort());
+  function draw(){ const m=$("fMonth").value,c=$("fCat").value,s=$("fSrc").value;
+    const f=tx.filter(r=>(!m||r.month===m)&&(!c||r.category===c)&&(!s||r.source===s));
+    const o=f.filter(r=>r.kind==="out").reduce((a,r)=>a+r.amount,0), i=f.filter(r=>r.kind==="in").reduce((a,r)=>a+r.amount,0);
+    $("txSub").textContent=`${plural(f.length,"transaction")}: ${fmt(o)} out, ${fmt(i)} in.`;
+    $("txTable").innerHTML=`<tr><th>Date</th><th>Vendor or payer</th><th>Category</th><th>Detail</th><th class="num">Amount</th></tr>`+
+      f.map(r=>`<tr><td class="mute" style="white-space:nowrap">${dShort(r.date)}</td><td>${safeUrl(r.link)?`<a href="${esc(safeUrl(r.link))}" target="_blank" rel="noopener">${esc(r.vendor)}</a>`:esc(r.vendor)} <span class="pill">${esc(r.source)}</span>${r.pending?' <span class="pill">pending</span>':""}</td><td>${esc(r.category)}</td><td class="small mute">${esc(r.note)}</td><td class="num ${r.kind==="in"?"in":""}">${r.kind==="in"?"+":""}${fmt(r.amount,2)}</td></tr>`).join("");
+  }
+  ["fMonth","fCat","fSrc"].forEach(i=>$(i).addEventListener("change",draw)); draw();
+})();
+
+// ---------- footer ----------
+(function(){
+  const ok = (S.checks||[]).filter(c=>c.ok).length, n = (S.checks||[]).length;
+  $("footer").textContent = `Sources: ${(S.sources||[]).join(", ")||"none"}. `
+    + (n ? `Reconciliation: ${ok} of ${plural(n,"account")} match their balances. ` : `Balances not reconciled (add opening_balance to accounts.json). `)
+    + `Spend excludes card bill payments, moves between your own accounts and investor money. This file stays on your computer.`;
+})();
+</script>
+</body>
+</html>

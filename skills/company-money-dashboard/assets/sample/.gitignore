@@ -1,0 +1,4 @@
+# Outputs of `python3 scripts/build.py assets/sample`
+dashboard.html
+summary.json
+money-context.md

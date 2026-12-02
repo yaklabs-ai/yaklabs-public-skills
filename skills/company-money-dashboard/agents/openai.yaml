@@ -1,0 +1,4 @@
+interface:
+  display_name: "Company Money Dashboard"
+  short_description: "Private dashboard of money in, money out, burn and runway"
+  default_prompt: "Use $company-money-dashboard to build a local dashboard of my company's money in and money out from our bank, cards and billing, with spend by category, burn and runway, a daily refresh, and a snapshot of the numbers kept in memory."

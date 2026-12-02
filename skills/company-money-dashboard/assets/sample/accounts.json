@@ -1,0 +1,36 @@
+{
+ "company": "Example Labs",
+ "currency": "USD",
+ "as_of": "2026-11-26",
+ "start_month": "2026-06",
+ "accounts": [
+  {
+   "name": "Checking",
+   "type": "bank",
+   "balance": 990039.05,
+   "opening_balance": 400000,
+   "opening_date": "2026-05-31"
+  },
+  {
+   "name": "Treasury",
+   "type": "investment",
+   "balance": 1285345.79,
+   "opening_balance": 0,
+   "opening_date": "2026-05-31"
+  },
+  {
+   "name": "Stripe balance",
+   "type": "bank",
+   "balance": 18356.11,
+   "opening_balance": 0,
+   "opening_date": "2026-05-31"
+  },
+  {
+   "name": "Company card",
+   "type": "card",
+   "balance": -14395.49,
+   "opening_balance": 0,
+   "opening_date": "2026-05-31"
+  }
+ ]
+}
